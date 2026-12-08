@@ -23,5 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 
-# Course syllabus PDF (keep local only)
+# Course syllabus PDF & local plan (keep local only)
 DeCuong_PHY10615_PhatTrienUngDungWeb_2026.pdf
+implementation_plan.md
