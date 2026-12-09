@@ -130,10 +130,10 @@ function MusicPlayerSection() {
         aria-label="Music player"
         tabIndex={0}
         onKeyDown={handleKeyDown}
-        className="mx-auto max-w-3xl rounded-2xl border border-slate-300/25 bg-[#1b073d]/75 px-4 py-8 shadow-lg backdrop-blur-[2px] sm:px-8"
+        className="mx-auto max-w-3xl overflow-hidden rounded-2xl border border-slate-300/25 bg-[#1b073d]/75 px-4 py-8 shadow-lg backdrop-blur-[2px] sm:px-8"
       >
         <div
-          className="relative mx-auto flex h-52 max-w-3xl items-center justify-center gap-3 sm:h-64 sm:gap-8"
+          className="relative mx-auto flex h-44 max-w-3xl items-center justify-center gap-2 sm:h-64 sm:gap-8"
           style={{ perspective: '1000px' }}
         >
           <button
@@ -146,7 +146,7 @@ function MusicPlayerSection() {
           </button>
 
           <div
-            className="relative h-36 w-64 shrink-0 sm:h-[225px] sm:w-[400px]"
+            className="relative h-28 w-44 shrink-0 sm:h-[225px] sm:w-[400px]"
             style={{ transformStyle: 'preserve-3d' }}
           >
             {songs.map((song, index) => {
