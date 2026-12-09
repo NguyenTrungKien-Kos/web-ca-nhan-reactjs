@@ -1,15 +1,30 @@
-import { Sparkles } from 'lucide-react'
+import NeonClickEffect from './components/NeonClickEffect'
+import Header from './components/Header'
+import Hero from './components/Hero'
+import ProjectsSection from './components/ProjectsSection'
+import GithubReposSection from './components/GithubReposSection'
+import BlogSection from './components/BlogSection'
+import MusicPlayerSection from './components/MusicPlayerSection'
+import ContactSection from './components/ContactSection'
+import Footer from './components/Footer'
 
 function App() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-[#270d54] px-4 text-[#f9f9f9]">
-      <div className="flex items-center gap-3 rounded-xl border border-slate-300/30 bg-[#1b073d]/70 px-6 py-4 shadow-lg">
-        <Sparkles className="h-6 w-6 text-[#cb41c6]" aria-hidden="true" />
-        <h1 className="text-xl font-bold">
-          Nguyen Trung Kien — React + Vite + Tailwind CSS
-        </h1>
-      </div>
-    </main>
+    <div className="flex min-h-screen flex-col">
+      <NeonClickEffect />
+      <Header />
+
+      <main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">
+        <Hero />
+        <ProjectsSection />
+        <GithubReposSection />
+        <BlogSection />
+        <MusicPlayerSection />
+        <ContactSection />
+      </main>
+
+      <Footer />
+    </div>
   )
 }
 
