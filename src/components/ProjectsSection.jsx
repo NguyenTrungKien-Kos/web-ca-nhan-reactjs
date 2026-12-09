@@ -15,7 +15,7 @@ function ProjectCard({ project }) {
       </p>
 
       <ul
-        aria-label={`Technologies used in ${project.title}`}
+        aria-label={`Categories for ${project.title}`}
         className="mb-5 flex flex-wrap gap-2"
       >
         {project.tags.map((tag) => (
@@ -70,7 +70,7 @@ function ProjectsSection() {
       <div
         id="filters"
         role="group"
-        aria-label="Filter projects by technology"
+        aria-label="Filter projects by category"
         className="mb-8 flex flex-wrap items-center justify-center gap-3"
       >
         {FILTER_TAGS.map((tag) => {
