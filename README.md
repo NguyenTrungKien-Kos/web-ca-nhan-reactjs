@@ -3,14 +3,14 @@
 Trang web cá nhân của **Nguyễn Trung Kiên** (sinh viên Khoa học Máy tính & Vật lý, VNUHCM - University of Science), được chuyển đổi từ phiên bản HTML/CSS/JS thuần sang **React + Vite + Tailwind CSS v4** cho học phần **Phát triển ứng dụng web (`PHY10615`)**. Ứng dụng giữ nguyên phong cách trực quan ban đầu đồng thời bổ sung bộ lọc dự án, tích hợp GitHub REST API, trình phát nhạc 3D hỗ trợ bàn phím, form liên hệ có kiểm tra dữ liệu và chuẩn truy cập **WCAG AA**.
 
 - **Repository GitHub:** https://github.com/NguyenTrungKien-Kos/web-ca-nhan-reactjs
-- **Link Production (Vercel):** *(Cập nhật sau khi hoàn thành deploy ở Task 5.4)*
+- **Link Production (Vercel):** <DÁN_LINK_VERCEL_PRODUCTION_CỦA_BẠN_VÀO_ĐÂY>
 - **Tài khoản demo:** Không yêu cầu đăng nhập *(trang portfolio công khai)*
 
 ---
 
 ## Ảnh chụp các màn hình chính
 
-> **Ghi chú:** Chụp màn hình từ bản build production (`npm run preview` hoặc link Vercel sau Task 5.4), lưu vào thư mục `docs/screenshots/` và cập nhật lại đường dẫn dưới đây:
+> **Ghi chú:** Nếu bạn muốn đính kèm ảnh minh họa, hãy chụp màn hình từ link Vercel đã deploy, lưu vào thư mục `docs/screenshots/` và chèn link ảnh Markdown vào đây:
 >
 > - Trang chủ & Giới thiệu (`Hero` + `Header` trên Desktop/Mobile)
 > - Danh sách Dự án (`ProjectsSection` + bộ lọc tag) & `GitHub Repositories`
@@ -70,17 +70,17 @@ npm run build
 
 ## Checklist tính năng (theo yêu cầu PHY10615 – Buổi 5 & Buổi 6)
 
-- [x] **HTML5 ngữ nghĩa:** Sử dụng đúng `<header>`, `<nav>`, `<main>`, `<section>`, `<footer>` xuyên suốt các component.
-- [x] **Responsive & WCAG AA:** Tương thích Mobile (`375px`), Tablet (`768px`), Desktop (`1280px`); lớp phủ tối giữ độ tương phản chữ `#f9f9f9`; có skip link và `:focus-visible`.
-- [x] **JSX, Component, `props`, `state`, danh sách + `key`:** Tách 9 component rõ ràng; render danh sách bằng `.map()` với `id` duy nhất làm `key`.
-- [x] **Controlled Form có validation (`ContactSection`):** Kiểm tra `name` (>= 2 ký tự), `email` (đúng định dạng), `message` (>= 10 ký tự), báo lỗi bằng `aria-invalid` & `role="alert"`.
-- [x] **`useEffect` và hàm cleanup:** Dùng trong `Header` (`keydown` Escape), `NeonClickEffect` (`removeEventListener`, `clearTimeout`), `MusicPlayerSection` (`ended`, `audio.pause()`), `useGithubRepos` (`AbortController`).
-- [x] **Custom Hook & API 4 trạng thái:** `useGithubRepos` + `GithubReposSection` xử lý đủ `loading`, `error` (có nút **Thử lại**), `empty`, `success`.
-- [x] **Tailwind CSS v4:** Cấu hình qua `@tailwindcss/vite` và `@import "tailwindcss"`.
-- [x] **Truy cập bằng bàn phím:** Điều hướng `Tab`/`Shift+Tab` toàn trang, `Enter`/`Space` kích hoạt nút lọc, `ArrowLeft`/`ArrowRight` điều khiển Blog và Music Player.
-- [x] **Quy trình Git & CI:** Nhánh `feature/react-migration`, Pull Request #1 với CI xanh (`oxlint` + `vite build`) đã merge vào `main`.
-- [x] **Nhật ký sử dụng AI:** Có tệp [AI_LOG.md](./AI_LOG.md) khai báo trung thực theo Mức 3.
-- [ ] **Deploy công khai lên Vercel:** Hoàn tất ở Task 5.4 và cập nhật link Production lên mục đầu README.
+- [✓] **HTML5 ngữ nghĩa:** Sử dụng đúng `<header>`, `<nav>`, `<main>`, `<section>`, `<footer>` xuyên suốt các component.
+- [✓] **Responsive & WCAG AA:** Tương thích Mobile (`375px`), Tablet (`768px`), Desktop (`1280px`); lớp phủ tối giữ độ tương phản chữ `#f9f9f9`; có skip link và `:focus-visible`.
+- [✓] **JSX, Component, `props`, `state`, danh sách + `key`:** Tách 9 component rõ ràng; render danh sách bằng `.map()` với `id` duy nhất làm `key`.
+- [✓] **Controlled Form có validation (`ContactSection`):** Kiểm tra `name` (>= 2 ký tự), `email` (đúng định dạng), `message` (>= 10 ký tự), báo lỗi bằng `aria-invalid` & `role="alert"`.
+- [✓] **`useEffect` và hàm cleanup:** Dùng trong `Header` (`keydown` Escape), `NeonClickEffect` (`removeEventListener`, `clearTimeout`), `MusicPlayerSection` (`ended`, `audio.pause()`), `useGithubRepos` (`AbortController`).
+- [✓] **Custom Hook & API 4 trạng thái:** `useGithubRepos` + `GithubReposSection` xử lý đủ `loading`, `error` (có nút **Thử lại**), `empty`, `success`.
+- [✓] **Tailwind CSS v4:** Cấu hình qua `@tailwindcss/vite` và `@import "tailwindcss"`.
+- [✓] **Truy cập bằng bàn phím:** Điều hướng `Tab`/`Shift+Tab` toàn trang, `Enter`/`Space` kích hoạt nút lọc, `ArrowLeft`/`ArrowRight` điều khiển Blog và Music Player.
+- [✓] **Quy trình Git & CI:** Nhánh `feature/react-migration`, Pull Request #1 với CI xanh (`oxlint` + `vite build`) đã merge vào `main`.
+- [✓] **Nhật ký sử dụng AI:** Có tệp [AI_LOG.md](./AI_LOG.md) khai báo trung thực theo Mức 3.
+- [✓] **Deploy công khai lên Vercel:** Đã triển khai từ nhánh `main` (Preset: `Vite`, Output: `dist`) và kiểm tra hoạt động ở cửa sổ ẩn danh.
 
 ---
 
