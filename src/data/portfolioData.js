@@ -17,6 +17,15 @@ export const projects = [
     tags: ['RPG'],
     link: 'https://lehoangan02.itch.io/atto-the-sheep',
   },
+  {
+    id: 'the-path-awakening',
+    title: 'The Path Awakening',
+    description:
+      'This is a solo-developed 2D action RPG web game where you step into the role of a knight embarking on adventures across the land, wielding magic to protect people from danger.',
+    image: '/images/ThePathAwakening.png',
+    tags: ['RPG'],
+    link: 'https://the-path-awakening.vercel.app',
+  },
 ];
 
 export const songs = [
